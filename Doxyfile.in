@@ -1,0 +1,10 @@
+PROJECT_NAME           = "@PACKAGE@"
+PROJECT_NUMBER         = "@VERSION@"
+OUTPUT_DIRECTORY       = doxygen-doc
+INPUT                  = @srcdir@/src mainpage.md
+USE_MDFILE_AS_MAINPAGE = mainpage.md
+EXTRACT_ALL            = YES
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+HAVE_DOT               = NO
+QUIET                  = YES
